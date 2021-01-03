@@ -65,7 +65,10 @@ $pin = 'ABC'; //Replace it with your payment gateway PIN
 $token = 123; //Replace it with payment token
 $order_id = 1; //Replace if with unique order id
 $ipg = new Dizatech\ParsianIpg\ParsianIpg(['pin' => $pin]);
-if( $_POST['status'] == 0 && $_POST['Token'] > 0 && $_POST['Token'] == $token && $_POST['OrderId'] == $order_id ){
+if(
+    $_POST['status'] == 0 && $_POST['Token'] > 0 &&
+    $_POST['Token'] == $token && $_POST['OrderId'] == $order_id )
+{
     $result = $ipg->confirmPayment( $_POST['Token'] );	
 }
 ```
