@@ -14,7 +14,7 @@ $ipg = new Dizatech\ParsianIpg\ParsianIpg(['pin' => $pin]);
 #### Arguments:
 * amount: payment amount in Rials
 * order_id: unique order id
-* call_back_url: URL to which payment may be redirected after payment
+* call_back_url: URL to which customer may be redirected after payment
 #### Returns:
 An object with the following properties:
 * status: `success` or `error`
